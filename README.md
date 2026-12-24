@@ -67,4 +67,4 @@ Quando a campainha toca, a placa envia `VD` ao aplicativo. No modo automático, 
 
 ---
 
-Desenvolvido por [Maria Brito](https://mariabdev.netlify.app/)
+Desenvolvido por [Maria Brito](https://dudabrito.netlify.app/)

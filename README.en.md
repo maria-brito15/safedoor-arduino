@@ -67,4 +67,4 @@ When the doorbell rings, the board sends `VD` to the app. In automatic mode, the
 
 ---
 
-Developed by [Maria Brito](https://mariabdev.netlify.app/)
+Developed by [Maria Brito](https://dudabrito.netlify.app/)
